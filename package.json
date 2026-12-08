@@ -1,7 +1,7 @@
 {
-  "name": "pre-entrega",
+  "name": "proyecto-final",
   "version": "1.0.0",
-  "description": "",
+  "description": "API REST para administración de productos con Express, Firebase Firestore y autenticación JWT",
   "type": "module",
   "main": "index.js",
   "scripts": {
@@ -9,5 +9,13 @@
   },
   "keywords": [],
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^2.4.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "firebase": "^13.4.0",
+    "jsonwebtoken": "^9.0.3"
+  }
 }
